@@ -90,6 +90,7 @@
     "arktype": "2.2.7",
     "c12": "4.0.0-rc.2",
     "cmd-mesh": "^0.5.0",
+    "devalue": "^6.0.3",
     "front-matter": "^4.0.2",
     "markdown-it": "^15.0.2",
     "monogram": "github:johnsoncodehk/monogram#8c489e29e000fbfd886fb89ecf2cfcc94bde38b6",

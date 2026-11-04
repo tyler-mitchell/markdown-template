@@ -67,6 +67,7 @@ export type RenderArguments<Input extends Type<any, any> | undefined> = undefine
 export interface CompiledDocument<
   Schema extends Module = Module<Record<string, unknown>>,
   Input extends Type<any, any> | undefined = Type<unknown, any> | undefined,
+  Frontmatter extends Record<string, unknown> = Record<string, unknown>,
 > {
   readonly source: string;
   readonly file?: string;
@@ -74,7 +75,7 @@ export interface CompiledDocument<
   readonly content: string;
   /** UTF-16 offset of the Markdown body in source. */
   readonly contentOffset: number;
-  readonly frontmatter: Readonly<Record<string, unknown>>;
+  readonly frontmatter: Readonly<Frontmatter>;
   /** Authored template constructs; excludes Markdown tokens and parser internals. */
   readonly children: readonly Part[];
   readonly schemas: Schema;

@@ -9,5 +9,6 @@ type Schemas = ReturnType<typeof type.module<{
     "reason?": "string"
   }
 }>>;
-declare const document: CompiledDocument<Schemas, Schemas["Retry"]>;
+const frontmatter = {schema:{Decision:"'retry' | 'stop'",Retry:{service:"string",decision:"Decision",delayMs:"string.numeric.parse","reason?":"string"}},input:"Retry"};
+declare const document: CompiledDocument<Schemas, Schemas["Retry"], typeof frontmatter>;
 export default document;

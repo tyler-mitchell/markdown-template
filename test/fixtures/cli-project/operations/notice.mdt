@@ -1,5 +1,13 @@
 ---
 title: Deployment notice
+category: operations
+priority: 2
+when: 2026-11-04
+labels:
+  - deployment
+  - notice
+owner:
+  team: release
 schema:
   Notice:
     service: string
