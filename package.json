@@ -111,7 +111,7 @@
   "engines": {
     "node": ">=24"
   },
-  "packageManager": "pnpm@11.5.2",
+  "packageManager": "pnpm@12.23.0",
   "fledgling": {
     "provider": "github",
     "workflow": "release.yml",
