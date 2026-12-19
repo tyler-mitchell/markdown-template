@@ -1,5 +1,11 @@
 # Changelog
 
+
+## 1.1.0
+<sub>2026-12-19</sub>
+
+- *(minor)* Generated document declarations now type custom frontmatter fields, including nested values and YAML dates.
+
 ## 1.0.0
 <sub>2026-11-04</sub>
 
