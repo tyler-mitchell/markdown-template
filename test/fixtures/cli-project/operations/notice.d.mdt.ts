@@ -13,5 +13,6 @@ type Schemas = ReturnType<typeof type.module<{
     ]
   }
 }>>;
-declare const document: CompiledDocument<Schemas, Schemas["Notice"]>;
+const frontmatter = {title:"Deployment notice",category:"operations",priority:2,when:new Date(1793750400000),labels:["deployment","notice"],owner:{team:"release"},schema:{Notice:{service:"string",timeoutMs:["number","@",{default:5000,description:"Maximum request duration."}]}},input:"Notice"};
+declare const document: CompiledDocument<Schemas, Schemas["Notice"], typeof frontmatter>;
 export default document;

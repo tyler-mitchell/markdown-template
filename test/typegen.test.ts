@@ -18,6 +18,13 @@ test("generates contracts that distinguish defaults and transformed arguments", 
     service: string;
     timeoutMs: number;
   }>();
+  expectTypeOf<typeof notice.frontmatter.category>().toEqualTypeOf<string>();
+  expectTypeOf<typeof notice.frontmatter.priority>().toEqualTypeOf<number>();
+  expectTypeOf<typeof notice.frontmatter.when>().toEqualTypeOf<Date>();
+  expectTypeOf<typeof notice.frontmatter.labels>().toEqualTypeOf<string[]>();
+  expectTypeOf<typeof notice.frontmatter.owner.team>().toEqualTypeOf<string>();
+  // @ts-expect-error Undeclared metadata must not acquire an index signature.
+  expectTypeOf<typeof notice.frontmatter.notDeclared>();
   expectTypeOf<typeof retry.schemas.Decision.infer>().toEqualTypeOf<"retry" | "stop">();
   expectTypeOf<typeof retry.input.inferIn>().toEqualTypeOf<{
     service: string;
